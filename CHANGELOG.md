@@ -1,5 +1,32 @@
 # Changelog
 
+## [0.7.0.25] - 2026-12-12 (Beta)
+
+- [Feat] Add dan and tower unlock conditions: dan clear status and gold (dc), dan songs reached (dr), tower badge (tb), highest tower floor reached (currently with any mods but might be rebalanced in the future) (tf) and tower lives left on a clear (tl)
+- [Enhance] Genre unlock conditions (sg) now show the genre's folder title (box.def TITLE localized) instead of the raw genre name, falling back to the genre name
+- [Fix] .optktct towers no longer copy their linked song's genre and jacket
+- [Fix] Read a .optktct tower's Unlock.json from its own folder instead of its linked song's folder
+
+## [0.7.0.24] - 2026-12-12 (Beta)
+
+- [Fix] Student palette in my room carrying over when changing characters
+
+## [0.7.0.23] - 2026-12-12 (Beta)
+
+- [Fix] Ignore input override on Windows to prevent mojibake paste due to weird .NET ANSI != UTF-8 schenanigans
+
+## [0.7.0.22] - 2026-12-12 (Beta)
+
+- [Feat] Provide a Lua call for hidden dan songs until they are reached
+
+## [0.7.0.21] - 2026-12-06 (Beta)
+
+- [Enhance] Refine skin validation: Warn and allow missing preview image; log all missing required stages
+
+## [0.7.0.20] - 2026-11-23 (Beta)
+
+- [Feat] Add INPUT extra methods in the Lua API to get input events in the input thread
+
 ## [0.7.0.19] - 2026-11-23 (Beta)
 
 - [Feat] Add CONFIG:GlobalOffsetMs to the Lua API

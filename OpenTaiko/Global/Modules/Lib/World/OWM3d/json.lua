@@ -266,6 +266,7 @@ function Json.parse(d, dir)
                     builtin = str(t, "builtin", nil),
                     file    = str(t, "file", nil),
                     filter  = str(t, "filter", "nearest"),
+                    grass   = num(t, "grass", nil),   -- grass density 0..2, nil = map default
                 }
             end
         end)
@@ -352,6 +353,7 @@ function Json.parse(d, dir)
             ripple = num(w, "ripple", 0.5),
             tex = str(w, "tex", "water"),
             color = col, deepColor = deep,      -- optional shallow/deep tint
+            body = str(w, "body", nil),         -- optional water body name (stage looks)
         }
     end)
 
